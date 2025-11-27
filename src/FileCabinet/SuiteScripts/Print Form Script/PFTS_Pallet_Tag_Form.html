@@ -1,0 +1,202 @@
+<?xml version="1.0"?>
+<!DOCTYPE pdf PUBLIC "-//big.faceless.org//report" "report-1.1.dtd">
+<pdfset>
+
+    <!--===========================================================================================-->
+    <#list pdf.COPY as Name>
+    <#list pdf.ROWS as row>
+        <!--===========================================================================================-->
+            <pdf lang="th" xml:lang="th">
+                <!--===========================================================================================--><head>
+                <meta charset="UTF-8" />
+                <meta name="servlet-cache" value="15s" />
+                <meta name="author" value="${metaObj.author}" />
+                <meta name="title" value="${metaObj.title}" />
+                <meta name="subject" value="${metaObj.subject}" />
+                <meta name="layout" value="one-column" />
+                <meta content="en-th" http-equiv="Content-Language" />
+                <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+                <title>${metaObj.title}</title>
+
+                <!-- New Print Form Invoice -->
+
+                <link name="ThaiFont" type="font" subtype="truetype" embed="true" src="${metaObj.ThaiFont_Regular}" src-bold="${metaObj.ThaiFont_Bold}" src-italic="${metaObj.ThaiFont_Italic}" src-bolditalic="${metaObj.ThaiFont_BoldItalic}" bytes="16" />
+
+                ${metaObj.tableline}
+
+                <style>
+                    * {font-family: ThaiFont, Arial, Calibri, Tahoma, sans-serif; color:#000;  line-height: 100%;}
+                    .F0047b3 {color:#0047b3;}
+                    .br_10{ corner-radius: 10px;}
+                    .ST3 {font-size:3pt; color: #000000; vertical-align: middle;}
+                    .ST3_R {font-size:3pt; color: red; vertical-align: middle;}
+                    .ST4 {font-size:4pt; color: #000000; vertical-align: middle;}
+                    .ST8_R {font-size:8pt; color: red; vertical-align: middle;}
+                    .ST8 {font-size:8pt; color: #000000; vertical-align: middle;}
+                    .ST6 {font-size:6pt; color: #000000; vertical-align: middle;}
+                    .ST10 {font-size:10pt; color: #000000; vertical-align: middle;}
+                    .ST10_R {font-size:10pt; color: red; vertical-align: middle;}
+                    .ST11 {font-size:11pt; color: #000000; vertical-align: middle;}
+                    .ST12 {font-size:12pt; color: #000000; vertical-align: middle;}
+                    .ST13 {font-size:13pt; color: #000000; vertical-align: middle;}
+                    .ST14 {font-size:14pt; color: #000000; vertical-align: middle;}
+                    .ST15 {font-size:15pt; color: #000000; vertical-align: middle;}
+                    .ST16 {font-size:16pt; color: #000000; vertical-align: middle;}
+                    .ST18 {font-size:18pt; color: #000000; vertical-align: middle;}
+                    .ST20 {font-size:20pt; color: #000000; vertical-align: middle;}
+                    .ST22 {font-size:22pt; color: #000000; vertical-align: middle;}
+                    .ST24 {font-size:24pt; color: #000000; vertical-align: middle;}
+                    .ST26 {font-size:26pt; color: #000000; vertical-align: middle;}
+                    .ST28 {font-size:28pt; color: #000000; vertical-align: middle;}
+                    .ST30 {font-size:30pt; color: #000000; vertical-align: middle;}
+                    .ST10_C {font-size:10pt; color: #0047b3; vertical-align: middle;}
+                    .ST11_C {font-size:11pt; color: #0047b3; vertical-align: middle;}
+                    .ST12_C {font-size:12pt; color: #0047b3; vertical-align: middle;}
+                    .ST13_C {font-size:13pt; color: #0047b3; vertical-align: middle;}
+                    .ST14_C {font-size:14pt; color: #0047b3; vertical-align: middle;}
+                    .ST16_C {font-size:16pt; color: #0047b3; vertical-align: middle;}
+                    .ST19_C {font-size:19pt; color: #0047b3; vertical-align: middle;}
+                    .ST20_C {font-size:20pt; color: #0047b3; vertical-align: middle;}
+                    .ST21_C {font-size:21pt; color: #0047b3; vertical-align: middle;}
+                    .ST22_C {font-size:22pt; color: #0047b3; vertical-align: middle;}
+                    .ST23_C {font-size:23pt; color: #0047b3; vertical-align: middle;}
+                    .ST24_C {font-size:24pt; color: #0047b3; vertical-align: middle;}
+                    .ST25_C {font-size:25pt; color: #0047b3; vertical-align: middle;}
+                    .HT { font-weight: bold; }
+
+                    .SB_T { border-top: .5px solid #000; }
+                    .SB_B { border-bottom: .5px solid #000; }
+                    .SB_R { border-right: .5px solid #000; }
+                    .SB_L { border-left: .5px solid #000; }
+                    .SB_T_G { border-top: .5px solid #888; }
+                    .SB_B_G { border-bottom: .5px solid #888; }
+                    .SB_R_G { border-right: .5px solid #888; }
+                    .SB_L_G { border-left: .5px solid #888; }
+                    .SB_ALL_G {border:.2px solid;  border-color:#888;}
+
+                    .SB_T_D {border-top:0.5px dotted; border-color:#000000;}
+                    .SB_L_D {border-left:0.5px dotted;  border-color:#000000;}
+                    .SB_R_D {border-right:0.5px dotted; border-color:#000000;}
+                    .SB_B_D {border-bottom:0.5px dotted; border-color:#000000;}
+
+                    .SB_B_D { border-bottom: .5px dotted #000; }
+                    .SB_B_DS { border-bottom: .5px  dashed #000; }
+
+                    .SB_B_GD { border-bottom: .5px dotted #888; }
+                    .SB_B_GDS { border-bottom: .5px  dashed #888; }
+                    hr {
+                        width: 190mm;
+                        color: black;
+                        background-color: black;
+                        height: 1px;
+                    }
+
+                </style>
+
+                ${record.PageStyle}
+
+                <!--====================================== DOCUMENT HEADER   ================================ -->
+                <macrolist>
+                    <macro id="myheader">
+                        <table align="center" width="90mm" cellspacing="0" cellpadding="0" style="table-layout: fixed;">
+                            <tr>
+                                <td width="15mm"></td>
+                                <td ></td>
+
+                            </tr>
+                            <tr>
+                                <td align="left"><p text-align="left"  style="padding-top:0mm; padding-bottom:0mm; padding-left:0mm; padding-right:0mm; line-height: 125%; ">${record.Comp_Logo}</p></td>
+                                <td align="left">
+                                    <table align="center" width="100%" cellspacing="0" cellpadding="0" style="table-layout: fixed;">
+                                        <tr>
+                                            <td width="20mm"></td>
+                                            <td width="2mm"></td>
+                                            <td ></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="3"><p text-align="left"  class="ST13 HT" style="padding-top:0mm; padding-bottom:0mm; padding-left:0mm; padding-right:0mm;  ">ใบกำกับพาเลท (Pallet Tag)</p></td>
+                                        </tr>
+                                        <tr>
+                                            <td ><p text-align="left"  class="ST13 HT" style="padding-top:0mm; padding-bottom:0mm; padding-left:0mm; padding-right:0mm;  ">Pallet No.</p></td>
+                                            <td ><p text-align="left"  class="ST13 HT" style="padding-top:0mm; padding-bottom:0mm; padding-left:0mm; padding-right:0mm;  ">:</p></td>
+                                            <td ><p text-align="left"  class="ST13" style="padding-top:0mm; padding-bottom:0mm; padding-left:0mm; padding-right:0mm;  ">${record.Pallet_No}</p></td>
+                                        </tr>
+                                    </table>
+                                </td>
+
+                            </tr>
+                        </table>
+
+                    </macro>
+
+                    <!--		////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////	 -->
+
+                    <macro id="myfooter">
+
+                        <!-- ===================================================================================================================== -->
+
+                        <table align="center" width="90mm" cellspacing="0" cellpadding="0" style="table-layout: fixed;">
+
+                            <tr>
+                                <td width ="56mm"><p text-align="left" class="ST8" style="padding-top:0mm; padding-bottom:0mm; padding-left:0mm; padding-right:0mm;">ผู้ออกเอกสาร / User ID : ${record.userName}</p></td>
+                                <td><p text-align="left" class="ST8" style="padding-top:0mm; padding-bottom:0mm; padding-left:0mm; padding-right:0mm; ">Printed Date ${record.Doc_PrintDate}</p></td>
+                            </tr>
+
+                        </table>
+                    </macro>
+                    <!--		////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////	 -->
+
+                    <macro id="pagewatermark">
+                        <!--============================================================================================= -->
+                        <div width="100%" height="100%">
+                            <p class="ST10" style="position: relative; opacity: 0.5; font-size: 100pt; color: alpha(50%, #FFAAAA)" rotate="-40" valign="middle" align="center"> ${record.watermark2}</p>
+                        </div>
+                        <!--============================================================================================= -->
+                    </macro>
+                    <!--		////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////	 -->
+                </macrolist>
+            </head>
+                <body lang="th-TH" size="${record.printwidth}" margin="0mm"   margin-right="0mm" margin-top="0mm" margin-bottom="0mm"  padding="0cm"   background-macro="pagewatermark">
+                    <#if record.PrintSize == 'A' >
+                        <table align="center" width="95%" valign="middle" cellspacing="0" cellpadding="0" style="table-layout: fixed;">
+                            <tr valign="middle" >
+                                <td width="14.5mm" valign="middle" align="center"  > <barcode width="12.5mm" height="14.5mm" padding="0" margin-right="-2" margin-left="-2" margin-top="-2" margin-bottom="-2" codetype="qrcode"  value="${record.Item_Code}|${record.Item_Name}|${record.Lot_No}|${record.Expirationdate}|${record.Tempt}|${record.Donor}"/> </td>
+                                <td valign="middle">
+                                    <table align="center" width="100%"  cellspacing="0" cellpadding="0" style="table-layout: fixed;">
+                                        <tr><td class="ST6 HT"><p style="padding-top:1mm; padding-bottom:0mm; padding-left:0mm; padding-right:0mm;">${record.Item_Code} </p></td></tr>
+                                        <tr> <td class="ST6"> <p>${record.Item_Name}</p></td></tr>
+                                        <tr> <td class="ST6"><p>Lot : ${record.Lot_No}</p></td></tr>
+                                        <tr> <td class="ST6"><p>Exp. : ${record.Expirationdate}</p></td></tr>
+                                        <tr> <td class="ST6"><p>Tempt. : ${record.Tempt}</p></td></tr>
+                                        <tr> <td class="ST6"><p>Donor : ${record.Donor} </p></td></tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    <#else>
+                        <table align="center" width="95%" valign="middle" cellspacing="0" cellpadding="0" style="table-layout: fixed;">
+                            <tr valign="middle" >
+                                <td width="23mm" valign="middle" align="center"  > <barcode width="23mm" height="25mm" padding="0" margin-right="-2" margin-left="-2" margin-top="-2" margin-bottom="-2" codetype="qrcode"  value="${record.Item_Code}|${record.Item_Name}|${record.Lot_No}|${record.Expirationdate}|${record.Tempt}|${record.Donor}"/> </td>
+                                <td valign="middle">
+                                    <table align="center" width="100%"  cellspacing="0" cellpadding="0" style="table-layout: fixed;">
+                                        <tr> <td class="ST12"><p>Lot : ${record.Lot_No}</p></td></tr>
+                                        <tr> <td class="ST12"><p>Exp. : ${record.Expirationdate}</p></td></tr>
+                                        <tr> <td class="ST12"><p>Tempt. : ${record.Tempt}</p></td></tr>
+                                        <tr> <td class="ST12"><p>Donor : ${record.Donor} </p></td></tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr valign="middle" >
+                                <td colspan="2" align="left">
+                                    <p class="ST12" style="padding-top:1mm; padding-bottom:0mm; padding-left:0mm; padding-right:0mm;">
+                                        <span class="HT">${record.Item_Code}</span> ${record.Item_Name}
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </#if>
+                </body>
+            </pdf>
+        </#list>
+    </#list>
+</pdfset>
