@@ -1,0 +1,1155 @@
+
+<pdf lang="th" xml:lang="th">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="servlet-cache" value="15s" />
+        <meta name="author" value="{metaObj.author}" />
+        <meta name="title" value="{metaObj.title}" />
+        <meta name="subject" value="{metaObj.subject}" />
+        <meta name="layout" value="one-column" />
+        <meta content="en-th" http-equiv="Content-Language" />
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+        <title>{metaObj.title}</title>
+
+        <!-- <link name="NotoSans" type="font" subtype="truetype" src="{nsfont.NotoSans_Regular}" src-bold="{nsfont.NotoSans_Bold}" src-italic="{nsfont.NotoSans_Italic}" src-bolditalic="{nsfont.NotoSans_BoldItalic}" bytes="2" /> -->
+        <link name="ThaiFont" type="font" subtype="truetype" src="{nsfont.ThaiFont_Regular}"
+            src-bold="{nsfont.ThaiFont_Bold}" 
+            src-italic="{nsfont.ThaiFont_Italic}"
+            src-bolditalic="{nsfont.ThaiFont_BoldItalic}" bytes="2" />
+        <!-- <link name="CenturyGothicFont" type="font" subtype="truetype" src="{nsfont.Century_Regular}" src-bold="{nsfont.Century_Bold}" src-italic="{nsfont.Century_Italic}" src-bolditalic="{nsfont.Century_BoldItalic}" bytes="2" /> -->
+        <!-- <link name="NotoSansThai" type="font" subtype="truetype" src="{nsfont.NotoSansThai_Regular}" src-bold="{nsfont.NotoSansThai_Bold}" bytes="2" /> -->
+        <style>
+            * {
+                /*  font-family: NotoSans, NotoSansThai, Arial, Calibri, Tahoma, sans-serif; font-size: 8pt; text-align: left; line-height: 130%; */
+                font-family: ThaiFont, Calibri, Tahoma, sans-serif;
+                /*font-size: 14pt; text-align: left; line-height: 90%;*/
+            }
+
+            table {
+                width: 100%;
+            }
+
+            table,
+            th,
+            td {
+                border: 0pt;
+            }
+
+            .titel {
+                TEXT-TRANSFORM: uppercase;
+            }
+
+            .corner_07{ 
+                corner-radius: 7px;
+            }
+
+            .HL13 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 13pt;
+                font-weight: bold;
+            }
+
+            .HL12 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 12pt;
+                font-weight: bold;
+            }
+
+            .HL10 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 10pt;
+                font-weight: bold;
+            }
+
+            .HL08 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 8pt;
+                font-weight: bold;
+            }
+
+            .ST18 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 18pt;
+            }
+
+            .ST13 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 13pt;
+            }
+
+            .ST12 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 12pt;
+            }
+
+            .ST11 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 11pt;
+            }
+
+            .ST10 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 10pt;
+            }
+
+            .ST08 {
+                font-family: Calibri, Tahoma, sans-serif;
+                font-size: 8pt;
+            }
+
+            .dash {
+                border-bottom-style: dashed;
+                border-bottom-color: #999999;
+                border-bottom-width: 0.3px;
+            }
+
+            .SB_T {
+                border-top: 1px solid;
+                border-color: #999999;
+            }
+
+            .SB_B {
+                border-bottom: 1px solid;
+                border-color: #999999;
+            }
+
+            .SB_R {
+                border-right: 1px solid;
+                border-color: #999999;
+            }
+
+            .SB_L {
+                border-left: 1px solid;
+                border-color: #999999;
+            }
+
+            .SB_DR {
+                border-right: 1px dotted;
+                border-color: #999999;
+            }
+
+            .SB_DL {
+                border-left: 1px solid;
+                border-color: #999999;
+            }
+
+            .SB_ALL {
+                border:1px solid;
+                border-color:#999999;
+            }
+
+            .SIGNATURE {
+                color:blue;
+                font-size:14pt;
+            }
+
+        </style>
+        <!-- MANAGECSS = ""
+                    MANAGEHEADER = "" -->
+        <macrolist>
+            <macro id="myheader">
+
+            </macro>
+            <macro id="myfooter">
+                <table class="SB_T_BB" width="100%" align="center" cellspacing="0px" cellpadding="0px">
+                    <tr>
+                        <td class="ST12" width="100%" align="right" valign="bottom">
+                            <pagenumber /> of
+                            <totalpages />
+                        </td>
+                    </tr>
+                </table>
+            </macro>
+            <macro id="page_watermark">
+                <div id="background" align="center" valign="middle" style="width: 650px; margin-top: 0px;">
+                    <p style="position: relative; opacity: 0.5; font-size: 200pt; color: alpha(50%, #AAAAAA)" rotate="-30" valign="middle" align="center">{watermask}</p>
+                </div>
+            </macro>
+        </macrolist>
+    </head>
+
+    <body header="myheader" header-height="0px" background-macro="page_watermark" footer="myfooter" footer-height="1%" padding="0.3in 0.5in 0.2in 0.5in" size="A4">
+        
+        <table width="700px" border="0" align="center" cellpadding="0" cellspacing="0" class="ST10">
+            <tbody>
+                <tr>
+                    <td height="1" align="left"></td>
+                </tr>
+                <tr>
+                    <td height="10" align="left" class="ST12">
+                        {copies}
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        
+        
+        <table width="700px" border="0" align="center" cellpadding="1" cellspacing="0"  class="ST13 SB_T SB_L SB_B SB_R">
+            <tbody >
+                <tr>
+                    <td width="100px"  class="SB_L SB_T"></td>
+                    <td height="25px" align="center" valign="middle" class="ST18 SB_T">
+                        <p text-align="center" margin="0px"><b>&nbsp;หนังสือรับรองการหักภาษี ณ ที่จ่าย</b></p>
+                    </td>
+                    <td width="90px" align="right" valign="bottom" class="ST12 SB_T">เล่มที่</td>
+                    <td width="5px"  class="SB_T"></td>
+                    <td width="120px" valign="bottom" class="ST12 dash SB_T SB_R" align="center">&nbsp;
+                    </td>
+                </tr>
+
+                <tr>
+                    <td width="100px"  class="SB_L"></td>
+                    <td height="20px" align="center" valign="middle" class="ST13">
+                        <p text-align="center" margin="0px">&nbsp;ตามมาตรา 50 ทวิ แห่งประมวลรัษฎากร</p>
+                    </td>
+                    <td width="90px" align="right" valign="bottom" class="ST12">เลขที่</td>
+                    <td width="5px"  class=""></td>
+                    <td width="120px" valign="bottom" class="ST12 dash SB_R" align="center">&nbsp;
+                        <b>{TaxDocNo}</b>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td height="1px" align="left" valign="middle" class="ST10 SB_L SB_R SB_B" colspan="5"></td>
+                    
+                </tr>
+            </tbody>
+        </table>
+        
+
+        <table width="700px" align="center" cellpadding="0" cellspacing="0" class="SB_L SB_B SB_R">
+            <tbody>
+                <tr>
+                    <td>
+                        <table cellspacing="0" cellpadding="0" width="690px">
+                            <tr>
+                                <td width="210px" height="20px" align="left" valign="middle" class="ST12">
+                                    <b>&nbsp;&nbsp;ผู้มีหน้าที่หักภาษี ณ ที่จ่าย : -</b>
+                                </td>
+                                <td width="250px" align="right" valign="middle" class="ST12"><b>เลขประจำตัวผู้เสียภาษีอากร (13 หลัก)*</b></td>
+                                <td width="5px"></td>
+                                <td class="ST12" align="right" width="230px" valign="middle">
+                                    <table cellspacing="0" cellpadding="0">
+                                        <tr style="line-height:16px">
+                                            <td class="ST12 SB_ALL"                 align="center" style="width:15px">{comtaxid_1}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{comtaxid_2}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{comtaxid_3}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{comtaxid_4}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"         align="center" style="width:15px">{comtaxid_5}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{comtaxid_6}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{comtaxid_7}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{comtaxid_8}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{comtaxid_9}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"         align="center" style="width:15px">{comtaxid_10}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{comtaxid_11}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"         align="center" style="width:15px">{comtaxid_12}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_ALL"                 align="center" style="width:15px">{comtaxid_13}</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <table cellspacing="0" cellpadding="0" width="690px">
+                            <tr>
+                                <td height="20px" align="left" valign="middle" class="ST12" width="35px"><b>&nbsp;&nbsp;ชื่อ</b></td>
+                                <td width="360px" align="left" valign="middle" {class_CompanyName}> : 
+                                    {CompanyName}
+                                </td>
+                                <td width="125px" align="left" valign="middle" class="ST12"><b>เลขประจำตัวผู้เสียภาษีอากร</b></td>
+                                <td width="5px"></td>
+                                <td class="ST12" align="center" width="175px" valign="middle">
+                                    <table cellspacing="0" cellpadding="0">
+                                        <tr style="line-height:16px">
+                                            <td class="ST12 SB_ALL"                align="center" style="width:15px">{XTAXID_1}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{XTAXID_2}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{XTAXID_3}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{XTAXID_4}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"        align="center" style="width:15px">{XTAXID_5}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{XTAXID_6}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{XTAXID_7}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{XTAXID_8}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"        align="center" style="width:15px">{XTAXID_9}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_ALL"                align="center" style="width:15px">{XTAXID_10}</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td width="31px"></td>
+                                <td height="10px" align="left" valign="middle" class="ST08" colspan="4">
+                                    <i>(ให้ระบุว่าเป็น บุคคล นิติบุคคล บริษัท สมาคม หรือคณะบุคคล)</i>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td height="2px"></td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <table cellspacing="0" cellpadding="0" width="690px">
+                            <tr>
+                                <td width="31px" height="20px" align="left" valign="middle" class="ST12"><b>&nbsp;&nbsp;ที่อยู่</b></td>
+                                <td width="657px" height="20px" align="left" valign="middle" class="ST12 dash" colspan="4"> : 
+                                    {CompanyAddress}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td width="31px"></td>
+                                <td height="10px" align="left" valign="middle" class="ST08" colspan="4">
+                                    <i>(ให้ระบุชื่ออาคาร/หมู่บ้าน ห้องเลขที่ ชั้นที่ เลขที่ ตรอก/ซอย หมู่ที่ ถนน ตำบล/แขวง อำเภอ/เขต จังหวัด)</i>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td height="2px"></td>
+                </tr>
+            </tbody>
+        </table>
+        
+
+        <table width="700px" align="center" cellpadding="0" cellspacing="0" class="SB_L SB_R">
+            <tbody>
+                <tr>
+                    <td>
+                        <table cellspacing="0" cellpadding="0" width="690px">
+                            <tr>
+                                <td width="210px" height="20px" align="left" valign="middle" class="ST12">
+                                    <b>&nbsp;&nbsp;ผู้ถูกหักภาษี ณ ที่จ่าย : -</b>
+                                </td>
+                                <td width="250px" align="right" valign="middle" class="ST12"><b>เลขประจำตัวผู้เสียภาษีอากร (13 หลัก)*</b></td>
+                                <td width="5px"></td>
+                                <td class="ST12" align="right" width="230px" valign="middle">
+                                    <table cellspacing="0" cellpadding="0">
+                                        <tr style="line-height:16px">
+                                            <td class="ST12 SB_ALL"                 align="center" style="width:15px">{Vendor_XPID_1}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{Vendor_XPID_2}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{Vendor_XPID_3}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{Vendor_XPID_4}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"         align="center" style="width:15px">{Vendor_XPID_5}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{Vendor_XPID_6}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{Vendor_XPID_7}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{Vendor_XPID_8}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{Vendor_XPID_9}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"         align="center" style="width:15px">{Vendor_XPID_10}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{Vendor_XPID_11}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"         align="center" style="width:15px">{Vendor_XPID_12}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_ALL"                 align="center" style="width:15px">{Vendor_XPID_13}</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <table cellspacing="0" cellpadding="0" width="690px">
+                            <tr>
+                                <td height="20px" align="left" valign="middle" class="ST12" width="35px"><b>&nbsp;&nbsp;ชื่อ</b></td>
+                                <td width="360px" align="left" valign="middle" {class_VendorName}> : 
+                                    {Vendor_CompanyName}
+                                </td>
+                                <td width="125px" align="left" valign="middle" class="ST12"><b>เลขประจำตัวผู้เสียภาษีอากร</b></td>
+                                <td width="5px"></td>
+                                <td class="ST12" align="center" width="175px" valign="middle">
+                                    <table cellspacing="0" cellpadding="0">
+                                        <tr style="line-height:16px">
+                                            <td class="ST12 SB_ALL"                align="center" style="width:15px">{Vendor_XTAXID_1}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{Vendor_XTAXID_2}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{Vendor_XTAXID_3}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{Vendor_XTAXID_4}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"        align="center" style="width:15px">{Vendor_XTAXID_5}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_T SB_B SB_L SB_DR"  align="center" style="width:15px">{Vendor_XTAXID_6}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{Vendor_XTAXID_7}</td>
+                                            <td class="ST12 SB_T SB_B SB_DR"       align="center" style="width:15px">{Vendor_XTAXID_8}</td>
+                                            <td class="ST12 SB_T SB_B SB_R"       align="center" style="width:15px">{Vendor_XTAXID_9}</td>
+                                            <td class="HL13"                        align="center" style="width:5px">-</td>
+                                            <td class="ST12 SB_ALL"                align="center" style="width:15px">{Vendor_XTAXID_10}</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td width="31px"></td>
+                                <td height="10px" align="left" valign="middle" class="ST08" colspan="4">
+                                    <i>(ให้ระบุว่าเป็น บุคคล นิติบุคคล บริษัท สมาคม หรือคณะบุคคล)</i>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td height="2px"></td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <table cellspacing="0" cellpadding="0" width="690px">
+                            <tr>
+                                <td width="31px" height="20px" align="left" valign="middle" class="ST12"><b>&nbsp;&nbsp;ที่อยู่</b></td>
+                                <td width="657px" height="20px" align="left" valign="middle" class="ST12 dash" colspan="4"> : 
+                                    {Vendor_CompanyAddress}
+                                </td>
+                            </tr>
+                            <tr>
+                                <td width="31px"></td>
+                                <td height="10px" align="left" valign="middle" class="ST08" colspan="4">
+                                    <i>(ให้ระบุชื่ออาคาร/หมู่บ้าน ห้องเลขที่ ชั้นที่ เลขที่ ตรอก/ซอย หมู่ที่ ถนน ตำบล/แขวง อำเภอ/เขต จังหวัด)</i>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <tr align="left" class="ST12">
+                    <td class="SB_B" height="50px" valign="middle">
+                        <table width="700px" border="0" align="center" cellpadding="0" cellspacing="0">
+                            <tbody>
+                                <tr class="ST12" height="19px">
+                                    <td width="50px">&nbsp;&nbsp;<b>ลำดับที่</b> </td>
+                                    <td class="HL13 SB_T SB_L SB_B SB_R" width="80px" height="15px" align="center" valign="middle">
+                                        {order}
+                                    </td>
+                                    <td width="50px">&nbsp;&nbsp;ในแบบ </td>
+
+                                    <td width="5px"></td>
+                                    <td class="HL08" width="15px" height="15px" align="center" valign="middle">{pndtype_1}</td>
+                                    <td valign="middle">&nbsp;(1) <b>ภ.ง.ด.1</b> </td>
+
+                                    <td width="5px"></td>
+                                    <td class="HL08" width="15px" height="15px" align="center" valign="middle">{pndtype_6}</td>
+                                    <td valign="middle">&nbsp;(2) <b>ภ.ง.ด.1ก</b> พิเศษ</td>
+
+                                    <td width="5px"></td>
+                                    <td class="HL08" width="15px" height="15px" align="center" valign="middle">{pndtype_2}</td>
+                                    <td valign="middle">&nbsp;(3) <b>ภ.ง.ด.2</b> </td>
+
+                                    <td width="5px"></td>
+                                    <td class="HL08" width="15px" height="15px" align="center" valign="middle">{pndtype_3}</td>
+                                    <td valign="middle">&nbsp;(4) <b>ภ.ง.ด.3</b> </td>
+
+                                </tr>
+                                
+                                <tr class="ST12" height="19px">
+                                    <td border="0" colspan="3" class="ST08" width="180px" height="15px" align="center" valign="top"><p text-align="center" margin="0px">
+                                        <i>(ให้สามารถอ้างอิงหรือสอบยันกันได้ระหว่างลำดับที่ตาม <br /> หนังสือรับรองฯ กับแบบยื่นรายการภาษีหักที่จ่าย)</i></p>
+                                    </td>
+
+                                    <td width="5px"></td>
+                                    <td class="HL08" width="15px" height="15px" align="center" valign="middle">{pndtype_7}</td>
+                                    <td valign="middle">&nbsp;(5) <b>ภ.ง.ด.2ก</b> </td>
+
+                                    <td width="5px"></td>
+                                    <td class="HL08" width="15px" height="15px" align="center" valign="middle">{pndtype_8}</td>
+                                    <td valign="middle">&nbsp;(6) <b>ภ.ง.ด.3ก</b> </td>
+
+                                    <td width="5px"></td>
+                                    <td class="HL08" width="15px" height="15px" align="center" valign="middle">{pndtype_4}</td>
+                                    <td valign="middle">&nbsp;(7) <b>ภ.ง.ด.53</b> </td>
+
+                                    <td width="5px" {show_pnd54}></td>
+                                    <td class="HL08" width="15px" height="15px" align="center" valign="middle" {show_pnd54}>{pndtype_5}</td>
+                                    <td valign="middle" {show_pnd54}>&nbsp;(8) <b>ภ.ง.ด.54</b> </td>
+
+
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+        
+        
+        <table width="700px" border="0" align="center" cellpadding="0" cellspacing="0" class="ST12">
+            <tbody>
+                
+
+                <tr align="center" class="HL12">
+                    <td height="30px" valign="middle" align="center" class="SB_L SB_R SB_B" width="400px">ประเภทเงินได้พึงประเมินที่จ่าย</td>
+                    <td width="100px" valign="middle" align="center" class="SB_R SB_B"><p text-align="center" margin="0px">วัน เดือน หรือ<br />ปีภาษี ที่จ่าย</p></td>
+                    <td width="100px" valign="middle" align="center" class="SB_R SB_B">จำนวนเงินที่จ่าย</td>
+                    <td width="100px" valign="middle" align="center" class="SB_R SB_B"><p text-align="center" margin="0px">ภาษีที่หัก<br />และนำส่งไว้</p></td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R" >
+                        <table border="0" cellspacing="1" cellpadding="1">
+                            <tbody>
+                                <tr>
+                                    <td width="5">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">1. เงินเดือน ค่าจ้าง เบี้ยเลี้ยง โบนัส ฯลฯ ตามมาตรา 40 (1)</p>
+                                        <!--label_1-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_1}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_1}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_1}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="1" cellpadding="1">
+                            <tbody>
+                                <tr>
+                                    <td width="5">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">2. ค่าธรรมเนียม ค่านายหน้า ฯลฯ ตามมาตรา 40 (2)</p>
+                                        <!--label_2-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_2}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_2}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_2}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="1" cellpadding="1">
+                            <tbody>
+                                <tr>
+                                    <td width="5">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">3. ค่าแห่งลิขสิทธิ์ ฯลฯ ตามมาตรา 40 (3)</p>
+                                        <!--label_3-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_3}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_3}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_3}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="1" cellpadding="1">
+                            <tbody>
+                                <tr>
+                                    <td width="5">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">4. (ก) ค่าดอกเบี้ย ฯลฯ ตามมาตรา 40 (4) ก</p>
+                                        <!--label_4-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_4}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_4}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_4}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="1" cellpadding="1">
+                            <tbody>
+                                <tr>
+                                    <td width="15">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left"> (ข) เงินปันผล เงินส่วนแบ่งกำไร ฯลฯ ตามมาตรา 40 (4) (ข)</p>
+                                        <!--label_4ข-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_16}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_16}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_16}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="1" cellpadding="1">
+                            <tbody>
+                                <tr>
+                                    <td width="20">&nbsp;</td>
+                                    <td class="ST12"> <p text-align="left">(1) กรณีผู้ได้รับเงินปันผลได้รับเครดิตภาษี โดยจ่ายจาก</p>
+                                        <!--label_4ข1-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R"></td>
+                    <td width="90" align="right" class="SB_R"></td>
+                    <td align="right" class="SB_R"></td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="38">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">กำไรสุทธิของกิจการที่ต้องเสียภาษีเงินได้นิติบุคคลในอัตราดังนี้</p></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="30">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">(1.1) อัตราร้อยละ 30 ของกำไรสุทธิ</p>
+                                        <!--label_5-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_5}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_5}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_5}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="30">&nbsp;</td>
+                                    <td class="ST12"> <p text-align="left">(1.2) อัตราร้อยละ 25 ของกำไรสุทธิ</p>
+                                        <!--label_6-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_6}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_6}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_6}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="30">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">(1.3) อัตราร้อยละ 20 ของกำไรสุทธิ</p>
+                                        <!--label_7-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_7}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_7}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                       {tax_7}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="30">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">(1.4) อัตราอื่น ๆ (ระบุ )........................ ของกำไรสุทธิ</p>
+                                        <!--label_8-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_8}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_8}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_8}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="20">&nbsp;</td>
+                                    <td class="ST12"> <p text-align="left">(2) กรณีผู้ได้รับเงินปันผลไม่ได้รับเครดิตภาษี เนื่องจากจ่ายจาก</p>
+                                        <!--label_4ข2-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R"></td>
+                    <td width="90" align="right" class="SB_R"></td>
+                    <td align="right" class="SB_R"></td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="30">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">(2.1) กำไรสุทธิของกิจการที่ได้รับยกเว้นภาษีเงินได้นิติบุคคล</p>
+                                        <!--label_9-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_9}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                       {pay_9}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_9}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="30">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">(2.2) เงินปันผลหรือเงินส่วนแบ่งของกำไรที่ได้รับยกเว้นไม่ต้องนำมารวม</p>
+                                        <!--label_10-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_10}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_10}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_10}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="55">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">คำนวณเป็นรายได้เพื่อเสียภาษีเงินได้นิติบุคคล</p></td>
+                                </tr>
+                            </tbody>
+                        </table>
+        
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="30">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">(2.3) กำไรสุทธิส่วนที่ได้หักผลขาดทุนสุทธิยกมาไม่เกิน 5 ปี </p>
+                                        <!--label_11-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">
+                        {date_11}</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_11}</td>
+                    <td align="right" class="SB_R">
+                        {tax_11}&nbsp;&nbsp;</td>
+                </tr>
+        
+                
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="55">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">ก่อนรอบระยะเวลาบัญชีปีปัจจุบัน</p></td>
+                                </tr>
+                            </tbody>
+                        </table>
+        
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="30">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">(2.4) กำไรที่รับรู้ทางบัญชีโดยวิธีส่วนได้เสีย (equity method)</p>
+                                        <!--label_12-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_12}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_12}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_12}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="30">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">(2.5) อื่น ๆ (ระบุ)</p>
+                                        <!--label_13-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_13}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_13}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                       {tax_13}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="7">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">5. การจ่ายเงินได้ที่ต้องหักภาษี ณ ที่จ่ายตามคำสั่งกรมสรรพากรที่ออกตามมาตรา 3 เตรส</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        &nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        &nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        &nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="15">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">(เช่น รางวัล ส่วนลดหรือประโยชน์ใด ๆ เนื่องจากการส่งเสริมการขาย รางวัลในการประกวด</p>
+                                        
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_14_1}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_14_1}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_14_1}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="15">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">การแข่งขัน การชิงโชค ค่าแสดงของนักแสดงสาธารณะ ค่าจ้างทำของ ค่าโฆษณา ค่าเช่า</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_14_2}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_14_2}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_14_2}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R">
+                        <table border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr>
+                                    <td width="15">&nbsp;</td>
+                                    <td class="ST12"><p text-align="left">ค่าขนส่ง ค่าบริการ ค่าเบี้ยประกันวินาศภัย ฯลฯ)</p>
+                                        <!--label_14-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_14_3}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_14_3}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_14_3}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R" >
+                        <table border="0"  width="700px">
+                            <tbody>
+                                <tr>
+                                    <td width="5"></td>
+                                    <td class="ST12" width="65px">6. อื่น ๆ (ระบุ)</td>
+                                    <td class="ST12 dash" width="290px">&nbsp;
+                                        {content_15_1}
+                                        <!--label_15-->
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                    <td align="center" class="SB_R">&nbsp;
+                        {date_15_1}&nbsp;</td>
+                    <td width="90" align="right" class="SB_R">
+                        {pay_15_1}&nbsp;&nbsp;</td>
+                    <td align="right" class="SB_R">
+                        {tax_15_1}&nbsp;&nbsp;</td>
+                </tr>
+                
+        
+
+                <!--otherrow-->
+        
+                <tr align="left" class="ST12" height="3px">
+                    <td class="ST12 SB_L SB_R"></td>
+                    <td class="SB_R"></td>
+                    <td class="SB_R"></td>
+                    <td class="SB_R"></td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R SB_B SB_T" align="right" valign="middle" colspan="2" height="25px">
+                        <b>รวมเงินที่จ่ายและภาษีที่หักนำส่ง&nbsp;&nbsp;</b></td>
+                    <td width="90" align="right" valign="middle" class="SB_R SB_B SB_T">
+                        {pay_sum}&nbsp;&nbsp;</td>
+                    <td width="90" align="right" valign="middle" class="SB_R SB_B SB_T">
+                        {tax_sum}&nbsp;&nbsp;</td>
+                </tr>
+        
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R SB_B" colspan="4" height="25px">
+                        <table width="650px" border="0" cellspacing="0" cellpadding="0">
+                            <tbody>
+                                <tr align="left">
+                                    <td class="ST12" width="180" valign="middle" height="25px"><b>&nbsp;&nbsp;รวมเงินภาษีที่หักนำส่ง (ตัวอักษร) &nbsp;</b></td>
+                                    <td class="ST12" align="right" valign="middle"><p text-align="left">{Taxtext}&nbsp;&nbsp;</p>
+                                        </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+                
+
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R SB_B" colspan="4" valign="middle" height="25px">
+                        <table width="690px" cellspacing="0" cellpadding="0" class="ST12">
+                            <tbody>
+                                <tr align="left">
+                                    <td width="20px">&nbsp;&nbsp;<b>เงินที่จ่ายเข้า</b> </td>
+                                    <td width="150px">&nbsp;&nbsp;กบข./กสจ./กองทุนสงเคราะห์ครูโรงเรียนเอกชน.........................บาท</td>
+                                    <td width="50px">&nbsp;&nbsp;กองทุนประกันสังคม.........................บาท</td>
+                                    <td width="105px">&nbsp;&nbsp;กองทนสำรองเลี้ยงชีพ.........................บาท</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+
+
+                <tr align="left" class="ST12">
+                    <td class="SB_L SB_R SB_B" colspan="4" valign="middle" height="25px">
+                        <table width="670px" border="0" cellspacing="0" cellpadding="0" class="ST12">
+                            <tbody>
+                                <tr align="left">
+                                    <td width="90px">&nbsp;&nbsp;<b>ผู้จ่ายเงิน</b> </td>
+                                    <td width="10px"></td>
+                                    <td class="HL08" width="15px" align="center" valign="middle">
+                                        {condition1}
+                                    </td>
+                                    <td width="105px">&nbsp;(1) หักภาษี ณ ที่จ่าย </td>
+                                    <td width="10px" height="15px"></td>
+                                    <td class="HL08" width="15px" align="center" valign="middle">
+                                        {condition2}
+                                    </td>
+                                    <td width="105px">&nbsp;(2) ออกภาษีให้ตลอดไป </td>
+                                    <td width="10px"></td>
+                                    <td class="HL08" width="15px" align="center" valign="middle">
+                                        {condition3}
+                                    </td>
+                                    <td width="105px">&nbsp;(3) ออกภาษีให้ครั้งเดียว </td>
+                                    <td width="10px"></td>
+                                    <td class="HL08" width="15px" align="center" valign="middle">
+                                        {condition4}
+                                    </td>
+                                    <td width="105px">&nbsp;(4) อื่น ๆ (ให้ระบุ)......................... </td>
+                                    <td width="10px"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+        
+                <tr align="left" class="ST12" valign="top">
+                    <td class="SB_L SB_R SB_B" colspan="4">
+                        <table width="700px" border="0" cellspacing="0" cellpadding="0" class="ST12">
+                            <tbody>
+                                <tr>
+                                    <td height="3" colspan="3" class="SB_R"></td>
+                                    <td height="3" colspan="2"></td>
+                                </tr>
+                                <tr valign="top">
+                                    <td width="65px"><b>&nbsp;&nbsp;คำเตือน</b></td>
+                                    <td align="left" width="210px"><p text-align="left">ผู้มีหน้าที่ออกหนังสือรับรองการหักภาษี ณ ที่จ่าย <br />ฝ่าฝืนไม่ปฏิบัติตามมาตรา
+                                        50 ทวิ แห่งประมวล<br />รัษฎากรต้องได้รับโทษทางอาญาตามมาตรา 35<br/> แห่งประมวลรัษฎากร</p></td>
+                                    <td width="5px" class="SB_R">&nbsp;&nbsp;</td>
+                                    <td align="right" valign="top" width="395px">
+                                        <table width="395px" cellspacing="0" cellpadding="0" class="ST12" valign="top">
+                                            <tbody>
+                                                <tr valign="top">
+                                                    <td align="center" colspan="4">
+                                                        <p text-align="center">ขอรับรองว่าข้อความและตัวเลขดังกล่าวข้างต้นถูกต้องตรงกับความจริงทุกประการ</p></td>
+                                                </tr>
+                                                <tr align="right">
+                                                    <td align="right" valign="bottom" height="35px" width="60px">&nbsp;ลงชื่อ&nbsp;</td>
+                                                    <td align="center" valign="bottom" width="150px" class="SIGNATURE" >
+                                                        {signature}</td>
+                                                    <td align="left" valign="bottom" width="50px">&nbsp; ผู้จ่ายเงิน&nbsp;</td>
+                                                    <td rowspan="3" align="left" valign="middle" width="50px">{stamp_wht}</td>
+                                                </tr>
+                                                <tr align="right">
+                                                    <td align="right" valign="bottom" width="45px"></td>
+                                                    <td align="center" valign="bottom" width="150px" class="dash">
+                                                        {dateissue}&nbsp;&nbsp;</td>
+                                                    <td align="left" valign="bottom" width="50px"></td>
+                                                    <td></td>
+                                                </tr>
+                                                <tr>
+                                                    <td valign="bottom" width="150px" colspan="3">
+                                                        <p padding-left="90px"><i>(วัน เดือน ปี ที่ออกหนังสือรับรองฯ)</i></p>
+                                                    </td>
+                                                    <td></td>
+                                                </tr>
+                                                
+                                            </tbody>
+                                        </table>
+                                    </td>
+                                    <td width="5px">&nbsp;&nbsp;</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+
+
+                <tr align="left" class="ST11">
+                    <td class="" colspan="4" valign="middle" height="25px">
+                        <table width="690px" cellspacing="0" cellpadding="0" class="ST11">
+                            <tbody>
+                                <tr align="left">
+                                    <td width="270px">หมายเหตุ &nbsp;&nbsp;เลขประจำตัวผู้เสียภาษีอากร (13 หลัก)* หมายถึง</td>
+                                    <td width="420px">1. กรณีบุคคลธรรมดาไทย ให้ใช้ เลขประจำตัวประชาชนของกรมการปกครอง</td>
+                                </tr>
+
+                                <tr align="left">
+                                    <td></td>
+                                    <td>2. กรณีนิติบุคคล ให้ใช้ เลขทะเบียนนิติบิคคลของกรมพัฒนาธุรกิจการค้า</td>
+                                </tr>
+
+                                <tr align="left">
+                                    <td></td>
+                                    <td>3. กรณอี่น ๆ นอกเหนือจาก 1. และ 2. ให้ใช้ เลขประจำตัวผู้เสียภาษีอากร (13 หลัก) ของกรมสรรพากร</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </body>
+
+</pdf>
